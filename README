@@ -13,6 +13,8 @@ bisect
 intervaltree
 pathlib
 urllib
+Numpy
+Re
 
 Usage
 The script used is in the repository
