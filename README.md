@@ -13,6 +13,8 @@ bisect
 intervaltree
 pathlib
 urllib
+Numpy
+Re
 
 # Usage
 The script used is in the repository named: ATAC_seq.py. Simply run this script in Python and it will generate the outputs for you.
